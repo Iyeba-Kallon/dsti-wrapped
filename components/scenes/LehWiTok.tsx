@@ -20,14 +20,23 @@ export default function LehWiTok() {
       <p className="fade mt-1 text-xl font-bold" style={{ animationDelay: ".8s" }}>
         Let us talk. Sign language, in every pocket.
       </p>
-      <div className="mt-auto flex items-end gap-3">
-        <RollNumber value={lehWiTok.downloads} delay={0.9} className="flex-none text-[96px]" style={{ letterSpacing: "-0.03em" }} />
-        <p className="fade m-0 pb-1.5 text-lg font-bold leading-tight" style={{ animationDelay: "1.2s" }}>
-          downloads
-          <br />
-          and growing
-        </p>
+      <div className="mt-auto grid grid-cols-2 gap-3">
+        <div>
+          <RollNumber value={lehWiTok.downloads} delay={0.9} className="text-[56px]" style={{ letterSpacing: "-0.03em" }} />
+          <p className="fade m-0 mt-1 text-base font-bold leading-tight" style={{ animationDelay: "1.2s" }}>
+            downloads
+          </p>
+        </div>
+        <div>
+          <RollNumber value={lehWiTok.videos} delay={1.1} className="text-[56px]" style={{ color: colors.white, letterSpacing: "-0.03em" }} />
+          <p className="fade m-0 mt-1 text-base font-bold leading-tight" style={{ animationDelay: "1.4s" }}>
+            sign-language videos
+          </p>
+        </div>
       </div>
+      <p className="fade m-0 mt-3 text-sm font-semibold" style={{ animationDelay: "1.7s" }}>
+        {lehWiTok.platforms}
+      </p>
     </section>
   );
 }

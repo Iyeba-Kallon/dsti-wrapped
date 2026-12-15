@@ -11,7 +11,12 @@ import Trained from "./scenes/Trained";
 import Verify from "./scenes/Verify";
 import LehWiTok from "./scenes/LehWiTok";
 import Mous from "./scenes/Mous";
+import Prestrack from "./scenes/Prestrack";
 import Health from "./scenes/Health";
+import SheInnovate from "./scenes/SheInnovate";
+import GovServices from "./scenes/GovServices";
+import InHouse from "./scenes/InHouse";
+import Looking2027 from "./scenes/Looking2027";
 import Months from "./scenes/Months";
 import BusiestMonth from "./scenes/BusiestMonth";
 import Summary from "./scenes/Summary";
@@ -100,13 +105,18 @@ export default function Story() {
           {scene.id === "big-year" && <BigYear />}
           {scene.id === "projects" && <Projects />}
           {scene.id === "launched" && <Launched />}
+          {scene.id === "prestrack" && <Prestrack />}
           {scene.id === "health" && <Health />}
           {scene.id === "trained" && <Trained />}
           {scene.id === "verify" && <Verify />}
           {scene.id === "leh-wi-tok" && <LehWiTok />}
+          {scene.id === "she-innovate" && <SheInnovate />}
+          {scene.id === "gov-services" && <GovServices />}
+          {scene.id === "in-house" && <InHouse />}
           {scene.id === "mous" && <Mous />}
           {scene.id === "months" && <Months />}
           {scene.id === "busiest-month" && <BusiestMonth />}
+          {scene.id === "looking-2027" && <Looking2027 />}
           {scene.id === "summary" && <Summary onReplay={replay} />}
         </div>
 

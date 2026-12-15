@@ -26,8 +26,11 @@ export default function Launched() {
               boxShadow: `0 4px 0 ${colors.navy}`,
             }}
           >
-            <span className="display flex-none text-[13px] leading-none opacity-85">{l.month}</span>
-            <span className="text-[15px] font-extrabold leading-tight">{l.name}</span>
+            {l.month && <span className="display flex-none text-[13px] leading-none opacity-85">{l.month}</span>}
+            <span className="text-[15px] font-extrabold leading-tight">
+              {l.name}
+              {l.note && <span className="block text-xs font-semibold opacity-80">{l.note}</span>}
+            </span>
           </li>
         ))}
       </ul>
