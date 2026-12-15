@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { colors, launches, mous, siteUrl, summaryTiles, topLaunches, topPartners, training } from "@/content/wrapped";
+import { colors, siteUrl, summaryTiles, topLaunches, topPartners, training } from "@/content/wrapped";
 
 const CONFETTI_COLORS = [colors.orange, colors.green, colors.blue, colors.yellow, colors.white];
 
@@ -37,7 +37,7 @@ export default function Summary({ onReplay }: { onReplay: () => void }) {
   const share = async () => {
     const data = {
       title: "DSTI Wrapped 2026",
-      text: `DSTI Wrapped 2026: ${training.thisYear} people trained, ${launches.length} launches, ${mous.length} new MoUs. Built by Team Magic. For Sierra Leone.`,
+      text: `DSTI Wrapped 2026: ${training.thisYear} people trained, ${summaryTiles.map((t) => `${t.value} ${t.label}`).join(", ")}. Built by Team Magic. For Sierra Leone.`,
       url: window.location.href,
     };
     if (navigator.share) {

@@ -14,11 +14,14 @@ export default function Trained() {
       <p className="fade mt-2 text-base font-semibold text-[#D4D6E8]" style={{ animationDelay: ".8s" }}>
         new learners this year. Each dot is 10 of them.
       </p>
-      <div aria-hidden="true" className="mt-4 grid grid-cols-11 gap-1.5">
+      <div aria-hidden="true" className="mt-3 grid grid-cols-[repeat(20,minmax(0,1fr))] gap-1">
         {Array.from({ length: training.dots }, (_, k) => (
-          <div key={k} className="pop aspect-square rounded-full" style={{ background: colors.green, animationDelay: `${0.9 + k * 0.012}s` }} />
+          <div key={k} className="pop aspect-square rounded-full" style={{ background: colors.green, animationDelay: `${0.9 + k * 0.01}s` }} />
         ))}
       </div>
+      <p className="fade mt-3 text-sm font-semibold text-[#D4D6E8]" style={{ animationDelay: "2.2s" }}>
+        {training.aiTraining}
+      </p>
       <div className="mt-auto border-t-2 border-white/20 pt-3.5">
         <p className="fade m-0 text-lg font-bold text-[#D4D6E8]" style={{ animationDelay: "2.4s" }}>
           added to our
@@ -29,6 +32,15 @@ export default function Trained() {
             learners and counting
           </span>
         </div>
+        <div className="mt-3 flex items-end gap-3">
+          <RollNumber value={training.learningPassport.value} delay={3.1} className="text-[44px]" style={{ color: colors.orange, letterSpacing: "-0.03em" }} />
+          <span className="fade pb-0.5 text-base font-bold" style={{ animationDelay: "3.3s" }}>
+            {training.learningPassport.label}
+          </span>
+        </div>
+        <p className="fade m-0 mt-2 text-sm font-semibold text-[#D4D6E8]" style={{ animationDelay: "3.6s" }}>
+          {training.hubs}
+        </p>
       </div>
     </section>
   );
