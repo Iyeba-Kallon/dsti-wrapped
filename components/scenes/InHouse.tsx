@@ -9,7 +9,7 @@ export default function InHouse() {
         </span>
         <span className="mask">
           <span className="rise stretch" style={{ animationDelay: ".25s", color: "transparent", WebkitTextStroke: `2px ${colors.navy}` }}>
-            ready for a home.
+            ready to scale.
           </span>
         </span>
       </h2>

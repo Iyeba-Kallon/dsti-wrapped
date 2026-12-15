@@ -22,17 +22,17 @@ export const siteUrl = "https://dsti.gov.sl/";
 
 export const projects = 26;
 
-type Launch = { month?: string; name: string; note?: string; bg: string; fg: string; rot: number };
+type Launch = { name: string; note?: string; bg: string; fg: string; rot: number };
 
 export const launches: Launch[] = [
   { name: "SLNMC Nursing Digital Regulatory Platform", bg: colors.white, fg: colors.navy, rot: -1.5 },
-  { month: "Apr", name: "EDSA Fault Reporting Chatbot", bg: colors.green, fg: colors.navy, rot: 1 },
+  { name: "EDSA Fault Reporting Chatbot", bg: colors.green, fg: colors.navy, rot: 1 },
   { name: "ECOWAS Registration Portal", note: "For the ECOWAS Mid-Year Summit 2026", bg: colors.yellow, fg: colors.navy, rot: -1 },
-  { month: "Jul", name: "National AI and Deepfake Awareness Campaign", bg: colors.orange, fg: colors.navy, rot: 1.5 },
-  { month: "Aug", name: "WAN Hub soft launch", bg: colors.white, fg: colors.navy, rot: -1 },
-  { month: "Sep", name: "PReSTrack national rollout", bg: colors.navy, fg: colors.white, rot: 2 },
-  { month: "7 Dec", name: "AHPC Digital Regulatory Platform", bg: colors.yellow, fg: colors.navy, rot: -2 },
-  { month: "Dec", name: "Leh Wi Tok sign-language app", bg: colors.green, fg: colors.navy, rot: 1 },
+  { name: "National AI and Deepfake Awareness Campaign", bg: colors.orange, fg: colors.navy, rot: 1.5 },
+  { name: "WAN Hub soft launch", bg: colors.white, fg: colors.navy, rot: -1 },
+  { name: "PReSTrack national rollout", bg: colors.navy, fg: colors.white, rot: 2 },
+  { name: "AHPC Digital Regulatory Platform", bg: colors.yellow, fg: colors.navy, rot: -2 },
+  { name: "Leh Wi Tok sign-language app", bg: colors.green, fg: colors.navy, rot: 1 },
 ];
 
 export const prestrack = {
@@ -71,10 +71,10 @@ export const training = {
 
 export const deepfake = {
   reached: "1,300+",
-  districtsConsulted: 14,
+  districtsConsulted: 15,
   districtsTotal: 16,
   regions: 4,
-  workshops: "6",
+  workshops: "4",
 };
 
 export const lehWiTok = {
@@ -93,7 +93,7 @@ export const sheInnovate = {
     { value: "150", label: "applied" },
     { value: "50", label: "finalists" },
   ],
-  finale: { label: "Grand finale", date: "15 December 2026", place: "Christex Foundation, Fourah Bay College" },
+  finale: { top: "Top 3", label: "Grand finale", date: "15 December 2026", place: "Christex Foundation, Fourah Bay College" },
 };
 
 export const govServices = [
