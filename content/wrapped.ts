@@ -93,7 +93,7 @@ export const sheInnovate = {
     { value: "150", label: "applied" },
     { value: "50", label: "finalists" },
   ],
-  finale: { top: "Top 3", label: "Grand finale", date: "15 December 2026", place: "Christex Foundation, Fourah Bay College" },
+  finale: { label: "Grand finale", headline: "Top 3 selected", note: "The strongest pitches of the challenge." },
 };
 
 export const govServices = [
