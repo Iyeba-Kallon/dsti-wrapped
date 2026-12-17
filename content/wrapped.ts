@@ -176,7 +176,7 @@ export const scenes = [
   { id: "launched", bg: colors.blue, light: true, duration: 6500 },
   { id: "prestrack", bg: colors.navy, light: false, duration: 7000 },
   { id: "health", bg: colors.orange, light: true, duration: 7500 },
-  { id: "trained", bg: colors.navy, light: false, duration: 7000 },
+  // { id: "trained", bg: colors.navy, light: false, duration: 7000 },
   { id: "verify", bg: colors.yellow, light: true, duration: 6000 },
   { id: "leh-wi-tok", bg: colors.orange, light: true, duration: 5500 },
   { id: "she-innovate", bg: colors.green, light: true, duration: 6000 },
