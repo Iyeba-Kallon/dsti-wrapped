@@ -21,6 +21,9 @@ export default function Verify() {
       <p className="fade mt-3 text-base font-semibold" style={{ animationDelay: ".7s" }}>
         The National AI and Deepfake Awareness Campaign
       </p>
+      <p className="fade m-0 mt-1 text-sm font-semibold opacity-80" style={{ animationDelay: ".8s" }}>
+        {deepfake.launched}
+      </p>
       <RollNumber value={deepfake.reached} delay={0.9} className="mt-4 text-[80px]" style={{ letterSpacing: "-0.03em" }} />
       <p className="fade m-0 text-lg font-bold" style={{ animationDelay: "1s" }}>
         people reached

@@ -22,13 +22,13 @@ export const siteUrl = "https://dsti.gov.sl/";
 
 export const projects = 26;
 
-type Launch = { name: string; note?: string; bg: string; fg: string; rot: number };
+type Launch = { month?: string; name: string; note?: string; bg: string; fg: string; rot: number };
 
 export const launches: Launch[] = [
   { name: "SLNMC Nursing Digital Regulatory Platform", bg: colors.white, fg: colors.navy, rot: -1.5 },
   { name: "EDSA Fault Reporting Chatbot", bg: colors.green, fg: colors.navy, rot: 1 },
   { name: "ECOWAS Registration Portal", note: "For the ECOWAS Mid-Year Summit 2026", bg: colors.yellow, fg: colors.navy, rot: -1 },
-  { name: "National AI and Deepfake Awareness Campaign", bg: colors.orange, fg: colors.navy, rot: 1.5 },
+  { month: "Sep", name: "National AI and Deepfake Awareness Campaign", bg: colors.orange, fg: colors.navy, rot: 1.5 },
   { name: "WAN Hub soft launch", bg: colors.white, fg: colors.navy, rot: -1 },
   { name: "PReSTrack national rollout", bg: colors.navy, fg: colors.white, rot: 2 },
   { name: "AHPC Digital Regulatory Platform", bg: colors.yellow, fg: colors.navy, rot: -2 },
@@ -70,6 +70,7 @@ export const training = {
 };
 
 export const deepfake = {
+  launched: "Officially launched in Freetown, September 2026",
   reached: "1,300+",
   districtsConsulted: 15,
   districtsTotal: 16,
@@ -119,6 +120,7 @@ export const mous = [
   { name: "OARG", month: "Jul", what: "Intellectual property and innovation", bg: colors.white },
   { name: "Pharmacy Board", month: "Aug", what: "Digital pharmaceutical regulation", bg: colors.orange },
   { name: "Fire Force", month: "Sep", what: "Digital emergency response", bg: colors.yellow },
+  { name: "SLMDC", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
 ];
 
 export const months = [
@@ -130,7 +132,7 @@ export const months = [
   { month: "Jun", text: "MoUs with ISOC, CRS and Limkokwing; Leh Wi Tok validated" },
   { month: "Jul", text: "120+ Tech for Kids grads; deepfake campaign begins" },
   { month: "Aug", text: "WAN Hub soft launch; largest Tech 101 class; Pharmacy Board MoU" },
-  { month: "Sep", text: "PReSTrack goes national; Fire Force MoU" },
+  { month: "Sep", text: "AI and Deepfake campaign officially launched; PReSTrack goes national" },
   { month: "Oct", text: "DSTI solutions shown to security and civil agencies" },
   { month: "Nov", text: "Salone Business Connect in Bo; AI training for doctors and Internal Affairs" },
   { month: "Dec", text: "AHPC platform and Leh Wi Tok launched; She Innovate finale" },
