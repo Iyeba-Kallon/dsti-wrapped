@@ -120,7 +120,7 @@ export const mous = [
   { name: "OARG", month: "Jul", what: "Intellectual property and innovation", bg: colors.white },
   { name: "Pharmacy Board", month: "Aug", what: "Digital pharmaceutical regulation", bg: colors.orange },
   { name: "Fire Force", month: "Sep", what: "Digital emergency response", bg: colors.yellow },
-  { name: "SLMDC", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
+  { name: "SLMDA", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
 ];
 
 export const months = [
@@ -132,7 +132,7 @@ export const months = [
   { month: "Jun", text: "MoUs with ISOC, CRS and Limkokwing; Leh Wi Tok validated" },
   { month: "Jul", text: "120+ Tech for Kids grads; deepfake campaign begins" },
   { month: "Aug", text: "WAN Hub soft launch; largest Tech 101 class; Pharmacy Board MoU" },
-  { month: "Sep", text: "AI and Deepfake campaign officially launched; PReSTrack goes national" },
+  { month: "Sep", text: "National AI and Deepfake Awareness Campaign launched; PReSTrack goes national" },
   { month: "Oct", text: "DSTI solutions shown to security and civil agencies" },
   { month: "Nov", text: "Salone Business Connect in Bo; AI training for doctors and Internal Affairs" },
   { month: "Dec", text: "AHPC platform and Leh Wi Tok launched; She Innovate finale" },
