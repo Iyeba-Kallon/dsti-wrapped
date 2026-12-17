@@ -163,7 +163,7 @@ export const topLaunches = ["PReSTrack national rollout", "AHPC platform", "EDSA
 export const topPartners = ["UNICEF", "MoH", "UNFPA", "EDSA", "ACC"];
 
 export const summaryTiles = [
-  { value: String(projects), label: "projects", bg: colors.navy, fg: colors.white },
+  { value: String(launches.length), label: "launches", bg: colors.navy, fg: colors.white },
   { value: prestrack.stats[0].value, label: "facilities on PReSTrack", bg: colors.white, fg: colors.navy },
   { value: govServices[0].value, label: "asset declarations", bg: colors.yellow, fg: colors.navy },
   { value: String(mous.length), label: "new MoUs", bg: colors.blue, fg: colors.navy },
