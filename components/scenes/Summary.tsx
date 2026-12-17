@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { colors, siteUrl, summaryTiles, topLaunches, topPartners, training } from "@/content/wrapped";
+import { colors, projects, sectors, siteUrl, summaryTiles, topLaunches, topPartners } from "@/content/wrapped";
 
 const CONFETTI_COLORS = [colors.orange, colors.green, colors.blue, colors.yellow, colors.white];
 
@@ -37,7 +37,7 @@ export default function Summary({ onReplay }: { onReplay: () => void }) {
   const share = async () => {
     const data = {
       title: "DSTI Wrapped 2026",
-      text: `DSTI Wrapped 2026: ${training.thisYear} people trained, ${summaryTiles.map((t) => `${t.value} ${t.label}`).join(", ")}. Built by Team Magic. For Sierra Leone.`,
+      text: `DSTI Wrapped 2026: ${projects} projects, ${summaryTiles.map((t) => `${t.value} ${t.label}`).join(", ")}. Built by Team Magic. For Sierra Leone.`,
       url: window.location.href,
     };
     if (navigator.share) {
@@ -97,9 +97,9 @@ export default function Summary({ onReplay }: { onReplay: () => void }) {
 
         <div className="mt-3 flex items-baseline gap-2.5 rounded-2xl px-3.5 py-3" style={{ background: colors.navy, color: colors.white }}>
           <span className="display text-[44px] leading-none" style={{ color: colors.green }}>
-            {training.thisYear}
+            {projects}
           </span>
-          <span className="text-[13px] font-bold leading-tight">people trained, adding to {training.allTime} learners</span>
+          <span className="text-[13px] font-bold leading-tight">projects across {sectors.length} sectors</span>
         </div>
 
         <div className="mt-3 grid grid-cols-2 gap-3">
