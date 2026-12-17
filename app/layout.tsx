@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/archivo/wdth.css";
 import "@fontsource-variable/inter";
 import "./globals.css";
+import { launches, mous, projects } from "@/content/wrapped";
 
 const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     "A year in review of the Directorate of Science, Technology and Innovation, Sierra Leone. Built by Team Magic. For Sierra Leone.",
   openGraph: {
     title: "DSTI Wrapped 2026",
-    description: "21 projects. 8 launches. 1,100+ people trained. Our 2026, played back.",
+    description: `${projects} projects. ${launches.length} launches. ${mous.length} new MoUs. Our 2026, played back.`,
     images: ["/dsti-logo.png"],
   },
   icons: { icon: "/dsti-logo.png" },
