@@ -120,7 +120,8 @@ export const mous = [
   { name: "OARG", month: "Jul", what: "Intellectual property and innovation", bg: colors.white },
   { name: "Pharmacy Board", month: "Aug", what: "Digital pharmaceutical regulation", bg: colors.orange },
   { name: "Fire Force", month: "Sep", what: "Digital emergency response", bg: colors.yellow },
-  { name: "SLMDA", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
+  { name: "SLMDA", bg: colors.green },
+  { name: "SLMDC", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
 ];
 
 export const months = [
