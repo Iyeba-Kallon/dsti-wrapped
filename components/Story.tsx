@@ -25,22 +25,27 @@ const STAGE_W = 390;
 const STAGE_H = 844;
 const TICK = 100;
 
-function useStageScale() {
-  const [scale, setScale] = useState(1);
+function useStage() {
+  const [stage, setStage] = useState({ scale: 1, width: STAGE_W, height: STAGE_H });
   useEffect(() => {
-    const update = () => setScale(Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H));
+    const update = () => {
+      const { innerWidth: w, innerHeight: h } = window;
+      const scale = Math.min(w / STAGE_W, h / STAGE_H);
+      const fill = w < 640;
+      setStage({ scale, width: fill ? w / scale : STAGE_W, height: fill ? h / scale : STAGE_H });
+    };
     update();
     window.addEventListener("resize", update);
     return () => window.removeEventListener("resize", update);
   }, []);
-  return scale;
+  return stage;
 }
 
 export default function Story() {
   const [index, setIndex] = useState(0);
   const [elapsed, setElapsed] = useState(0);
   const [paused, setPaused] = useState(false);
-  const scale = useStageScale();
+  const { scale, width, height } = useStage();
   const scene = scenes[index];
   const last = scenes.length - 1;
 
@@ -89,12 +94,12 @@ export default function Story() {
   const track = scene.light ? "rgba(31,32,65,0.22)" : "rgba(255,255,255,0.25)";
 
   return (
-    <div style={{ width: STAGE_W * scale, height: STAGE_H * scale }} className="relative">
+    <div style={{ width: width * scale, height: height * scale }} className="relative">
       <div
         className="absolute left-0 top-0 overflow-hidden sm:rounded-[28px]"
         style={{
-          width: STAGE_W,
-          height: STAGE_H,
+          width,
+          height,
           transform: `scale(${scale})`,
           transformOrigin: "top left",
           background: scene.bg,
@@ -140,10 +145,10 @@ export default function Story() {
         <div className="absolute inset-x-0 top-0 z-10 px-[14px] pt-[14px]" style={{ color: fg }}>
           <div className="flex gap-[3px]" role="progressbar" aria-valuemin={1} aria-valuemax={scenes.length} aria-valuenow={index + 1}>
             {scenes.map((s, j) => {
-              const width = j < index ? 100 : j === index ? (s.duration ? Math.min(100, (elapsed / s.duration) * 100) : 100) : 0;
+              const done = j < index ? 100 : j === index ? (s.duration ? Math.min(100, (elapsed / s.duration) * 100) : 100) : 0;
               return (
                 <div key={s.id} className="h-[3px] flex-1 overflow-hidden rounded-sm" style={{ background: track }}>
-                  <div className="h-full" style={{ width: `${width}%`, background: fg }} />
+                  <div className="h-full" style={{ width: `${done}%`, background: fg }} />
                 </div>
               );
             })}
