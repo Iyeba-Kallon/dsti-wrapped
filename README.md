@@ -1,6 +1,6 @@
 # DSTI Wrapped 2026
 
-An animated, Wrapped-style year in review for the Directorate of Science, Technology and Innovation (DSTI), Sierra Leone. Ten story scenes covering the projects, launches, training, partnerships and people behind 2026.
+An animated, Wrapped-style year in review for the Directorate of Science, Technology and Innovation (DSTI), Sierra Leone. Seventeen story scenes covering the projects, launches, training, partnerships and people behind 2026.
 
 Built by Team Magic. For Sierra Leone.
 
@@ -22,7 +22,27 @@ Open http://localhost:3000.
 
 ## Editing content
 
-Every figure, name and date lives in `content/wrapped.ts`. Change a value there and every scene that uses it updates. Scene order and timing are set in the `scenes` array in the same file.
+Every figure, name and date lives in `content/wrapped.ts`. Change a value there and every scene that uses it updates. Totals such as people trained, the girls' percentage, launches and MoUs are calculated from the lists in that file, so edit the list entries rather than the totals. Scene order and timing are set in the `scenes` array in the same file.
+
+## Scenes
+
+1. Intro
+2. Big year
+3. Projects: 26 projects across five sectors
+4. Launched: the year's big launches
+5. PReSTrack: the national rollout
+6. Health: one platform pattern, four health regulators
+7. Trained: 8,664 people. 8,574 were certified at four Digital Learning Hubs (58% girls) and 90 were trained in everyday AI
+8. Verify: the National AI and Deepfake Awareness Campaign
+9. Leh Wi Tok: the sign-language app
+10. She Innovate Challenge 2026
+11. Government services by the numbers
+12. Built in-house by DSTI
+13. MoUs: 9 new partnerships
+14. Twelve months
+15. Busiest month
+16. Looking to 2027 (proposals only)
+17. Summary and share card
 
 ## Controls
 
@@ -37,4 +57,4 @@ Import the repository into Vercel. No environment variables are needed; the defa
 
 ## Sources
 
-Figures come from DSTI's 2026 news posts and official social channels. Totals marked with a plus sign are minimums.
+Figures come from the "DSTI Projects: 2026 in Review" deck (December 2026), DSTI's official 2026 Digital Learning Hub figures, DSTI's 2026 news posts and its official social channels. Totals marked with a plus sign are minimums.
