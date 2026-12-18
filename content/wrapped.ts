@@ -76,6 +76,7 @@ export const certified = {
   perDot: 100,
   allTime: "84,000+",
   why: "More girls than boys gained digital skills this year.",
+  aiTraining: "We also trained 30 doctors, 30 Internal Affairs staff and 30 Africell staff in everyday AI.",
 };
 
 export const girlsShare = Math.round((certified.girls / certified.total) * 100);

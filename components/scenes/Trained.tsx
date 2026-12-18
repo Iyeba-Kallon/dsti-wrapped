@@ -61,6 +61,9 @@ export default function Trained() {
       <p className="fade m-0 mt-4 text-base font-bold" style={{ animationDelay: "3.2s" }}>
         {certified.why}
       </p>
+      <p className="fade m-0 mt-2 text-sm font-semibold text-[#D4D6E8]" style={{ animationDelay: "3.4s" }}>
+        {certified.aiTraining}
+      </p>
 
       <div className="mt-auto border-t-2 border-white/20 pt-3">
         <p className="fade m-0 text-lg font-bold text-[#D4D6E8]" style={{ animationDelay: "3.5s" }}>
