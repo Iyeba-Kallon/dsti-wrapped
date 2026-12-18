@@ -136,13 +136,13 @@ export const inHouse = [
 ];
 
 export const mous = [
-  { name: "SLRA", month: "Jan", what: "Roads Authority: road asset management", bg: colors.white },
-  { name: "ISOC", month: "Jun", what: "Internet Society: digital inclusion and online safety", bg: colors.yellow },
-  { name: "CRS", month: "Jun", what: "Catholic Relief Services: geospatial data", bg: colors.green },
-  { name: "Limkokwing", month: "Jun", what: "University partnership: skills and youth", bg: colors.blue },
-  { name: "OARG", month: "Jul", what: "Intellectual property and innovation", bg: colors.white },
-  { name: "Pharmacy Board", month: "Aug", what: "Digital pharmaceutical regulation", bg: colors.orange },
-  { name: "Fire Force", month: "Sep", what: "Digital emergency response", bg: colors.yellow },
+  { name: "SLRA", what: "Roads Authority: road asset management", bg: colors.white },
+  { name: "ISOC", what: "Internet Society: digital inclusion and online safety", bg: colors.yellow },
+  { name: "CRS", what: "Catholic Relief Services: geospatial data", bg: colors.green },
+  { name: "Limkokwing", what: "University partnership: skills and youth", bg: colors.blue },
+  { name: "OARG", what: "Intellectual property and innovation", bg: colors.white },
+  { name: "Pharmacy Board", what: "Digital pharmaceutical regulation", bg: colors.orange },
+  { name: "Fire Force", what: "Digital emergency response", bg: colors.yellow },
   { name: "SLMDC", what: "Medical and Dental Council: digital regulation", bg: colors.blue },
   { name: "SLMDA", what: "Medical and Dental Association: AI and digital health", bg: colors.green },
 ];
