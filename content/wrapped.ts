@@ -135,6 +135,32 @@ export const inHouse = [
   { name: "Climate Stakeholder Dashboard", status: "Phase I complete", bg: colors.white, rot: -1.5 },
 ];
 
+type Event = { name: string; place: string; month?: string; ink: string; rot: number };
+
+export const events: { why: string; list: Event[] } = {
+  why: "Showing up where Sierra Leone's digital future is decided.",
+  list: [
+    { name: "AI and Deepfake campaign launch", place: "Freetown", month: "Sep", ink: colors.yellow, rot: -6 },
+    { name: "ECOWAS Mid-Year Summit accreditation", place: "Freetown", ink: colors.green, rot: 4 },
+    { name: "Timbuktoo UniPod Innovation Hub launch", place: "FBC", month: "Jul", ink: colors.orange, rot: 3 },
+    { name: "Salone Business Connect, Bo edition, with ITC", place: "Bo", month: "Nov", ink: colors.blue, rot: -4 },
+    { name: "DPGA Annual Members Meeting", place: "Paris", month: "Nov", ink: colors.white, rot: -3 },
+    { name: "She Innovate grand finale", place: "FBC", month: "Dec", ink: colors.yellow, rot: 5 },
+  ],
+};
+
+export const activities = {
+  why: "Every partnership brings a service closer to citizens.",
+  list: [
+    { partner: "Ministry of Lands, JICA, Aero Toyota", what: "National base map", bg: colors.white, rot: -1.5 },
+    { partner: "Sierra Leone Police", what: "ICT training programme", bg: colors.navy, rot: 1 },
+    { partner: "UNICEF", what: "Project Giga school connectivity", bg: colors.yellow, rot: -1 },
+    { partner: "MoPED", what: "Data for national planning", bg: colors.blue, rot: 1.5 },
+    { partner: "Ministry of Health (DPHC)", what: "Primary health care systems", bg: colors.orange, rot: -1 },
+    { partner: "CRS", what: "Spatial data workshop for government staff", bg: colors.white, rot: 1 },
+  ],
+};
+
 export const mous = [
   { name: "SLRA", what: "Roads Authority: road asset management", bg: colors.white },
   { name: "ISOC", what: "Internet Society: digital inclusion and online safety", bg: colors.yellow },
@@ -200,6 +226,8 @@ export const scenes = [
   { id: "big-year", bg: colors.orange, light: true, duration: 4500 },
   { id: "projects", bg: colors.green, light: true, duration: 5000 },
   { id: "launched", bg: colors.blue, light: true, duration: 6500 },
+  { id: "events", bg: colors.navy, light: false, duration: 7000 },
+  { id: "activities", bg: colors.green, light: true, duration: 7000 },
   { id: "prestrack", bg: colors.navy, light: false, duration: 7000 },
   { id: "health", bg: colors.orange, light: true, duration: 7500 },
   { id: "trained", bg: colors.navy, light: false, duration: 7500 },
