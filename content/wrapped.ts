@@ -76,8 +76,17 @@ export const certified = {
   perDot: 100,
   allTime: "84,000+",
   why: "More girls than boys gained digital skills this year.",
-  aiTraining: "We also trained 30 doctors, 30 Internal Affairs staff and 30 Africell staff in everyday AI.",
 };
+
+export const aiTrainees = [
+  { group: "doctors", count: 30 },
+  { group: "Internal Affairs staff", count: 30 },
+  { group: "Africell staff", count: 30 },
+];
+
+export const aiTrained = aiTrainees.reduce((sum, t) => sum + t.count, 0);
+
+export const trainedTotal = certified.total + aiTrained;
 
 export const girlsShare = Math.round((certified.girls / certified.total) * 100);
 
