@@ -7,15 +7,13 @@ import Intro from "./scenes/Intro";
 import BigYear from "./scenes/BigYear";
 import Projects from "./scenes/Projects";
 import Launched from "./scenes/Launched";
-import Events from "./scenes/Events";
-import Activities from "./scenes/Activities";
+import OutAndAbout from "./scenes/OutAndAbout";
 import Trained from "./scenes/Trained";
 import Verify from "./scenes/Verify";
 import LehWiTok from "./scenes/LehWiTok";
 import Mous from "./scenes/Mous";
 import Prestrack from "./scenes/Prestrack";
 import Health from "./scenes/Health";
-import SheInnovate from "./scenes/SheInnovate";
 import GovServices from "./scenes/GovServices";
 import InHouse from "./scenes/InHouse";
 import Looking2027 from "./scenes/Looking2027";
@@ -112,14 +110,12 @@ export default function Story() {
           {scene.id === "big-year" && <BigYear />}
           {scene.id === "projects" && <Projects />}
           {scene.id === "launched" && <Launched />}
-          {scene.id === "events" && <Events />}
-          {scene.id === "activities" && <Activities />}
+          {scene.id === "out-and-about" && <OutAndAbout />}
           {scene.id === "prestrack" && <Prestrack />}
           {scene.id === "health" && <Health />}
           {scene.id === "trained" && <Trained />}
           {scene.id === "verify" && <Verify />}
           {scene.id === "leh-wi-tok" && <LehWiTok />}
-          {scene.id === "she-innovate" && <SheInnovate />}
           {scene.id === "gov-services" && <GovServices />}
           {scene.id === "in-house" && <InHouse />}
           {scene.id === "mous" && <Mous />}

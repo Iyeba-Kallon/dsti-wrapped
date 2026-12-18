@@ -30,12 +30,12 @@ Every figure, name and date lives in `content/wrapped.ts`. Change a value there 
 2. Big year
 3. Projects: 26 projects across five sectors
 4. Launched: the year's big launches
-5. PReSTrack: the national rollout
-6. Health: one platform pattern, four health regulators
-7. Trained: 8,664 people. 8,574 were certified at four Digital Learning Hubs (58% girls) and 90 were trained in everyday AI
-8. Verify: the National AI and Deepfake Awareness Campaign
-9. Leh Wi Tok: the sign-language app
-10. She Innovate Challenge 2026
+5. Out and about: seven events, from the deepfake campaign launch to the She Innovate grand finale
+6. PReSTrack: the national rollout
+7. Health: one platform pattern, four health regulators
+8. Trained: 8,664 people. 8,574 were certified at four Digital Learning Hubs (58% girls) and 90 were trained in everyday AI
+9. Verify: the National AI and Deepfake Awareness Campaign
+10. Leh Wi Tok: the sign-language app
 11. Government services by the numbers
 12. Built in-house by DSTI
 13. MoUs: 9 new partnerships
