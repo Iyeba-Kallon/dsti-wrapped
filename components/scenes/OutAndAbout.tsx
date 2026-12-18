@@ -40,8 +40,8 @@ export default function OutAndAbout() {
               </span>
               <span aria-hidden="true" className="absolute -top-[7px] left-[57px] h-3.5 w-3.5 rounded-full" style={{ background: colors.navy }} />
               <span aria-hidden="true" className="absolute -bottom-[7px] left-[57px] h-3.5 w-3.5 rounded-full" style={{ background: colors.navy }} />
-              <span className="min-w-0 flex-1 px-3 py-[7px]">
-                <span className="block text-[13.5px] font-extrabold leading-tight">{t.name}</span>
+              <span className="min-w-0 flex-1 px-2.5 py-[7px]">
+                <span className="block text-[13px] font-extrabold leading-tight">{t.name}</span>
                 {t.place && <span className="block text-xs font-semibold leading-tight opacity-80">{t.place}</span>}
                 {t.extra && <span className="display mt-0.5 block text-[11px] leading-tight">{t.extra}</span>}
               </span>

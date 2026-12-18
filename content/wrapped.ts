@@ -134,6 +134,7 @@ export const outAndAbout = {
     { stub: "Jul", name: "National base map", place: "With JICA and Aero Toyota" },
     { stub: "Nov", name: "Salone Business Connect", place: "Bo" },
     { stub: "Nov", name: "DPGA Annual Members Meeting", place: "Paris" },
+    { stub: "Nov", name: "AI and Deepfake regional workshops" },
     { stub: "Dec", name: "She Innovate grand finale", place: "FBC", extra: "150 girls applied, 50 finalists" },
   ] as { stub: string; name: string; place?: string; extra?: string }[],
 };
