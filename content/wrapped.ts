@@ -110,16 +110,6 @@ export const lehWiTok = {
   platforms: "Android live on Google Play. iOS on the way.",
 };
 
-export const sheInnovate = {
-  name: "She Innovate Challenge 2026",
-  about: "An all-girls innovation pitch challenge with UNICEF and the Christex Foundation.",
-  stages: [
-    { value: "150", label: "applied" },
-    { value: "50", label: "finalists" },
-  ],
-  finale: { label: "Grand finale", headline: "Top 3 selected", note: "The strongest pitches of the challenge." },
-};
-
 export const govServices = [
   { name: "ACC Asset Declaration", value: "15,554", label: "declarations submitted", note: "From 224 MDAs", bg: colors.orange, fg: colors.navy },
   { name: "EDSA Chatbot", value: "243", label: "cases recorded so far", note: "Built for 500,000+ citizens", bg: colors.green, fg: colors.navy },
@@ -135,30 +125,17 @@ export const inHouse = [
   { name: "Climate Stakeholder Dashboard", status: "Phase I complete", bg: colors.white, rot: -1.5 },
 ];
 
-type Event = { name: string; place: string; month?: string; ink: string; rot: number };
-
-export const events: { why: string; list: Event[] } = {
+export const outAndAbout = {
   why: "Showing up where Sierra Leone's digital future is decided.",
-  list: [
-    { name: "AI and Deepfake campaign launch", place: "Freetown", month: "Sep", ink: colors.yellow, rot: -6 },
-    { name: "ECOWAS Mid-Year Summit accreditation", place: "Freetown", ink: colors.green, rot: 4 },
-    { name: "Timbuktoo UniPod Innovation Hub launch", place: "FBC", month: "Jul", ink: colors.orange, rot: 3 },
-    { name: "Salone Business Connect, Bo edition, with ITC", place: "Bo", month: "Nov", ink: colors.blue, rot: -4 },
-    { name: "DPGA Annual Members Meeting", place: "Paris", month: "Nov", ink: colors.white, rot: -3 },
-    { name: "She Innovate grand finale", place: "FBC", month: "Dec", ink: colors.yellow, rot: 5 },
-  ],
-};
-
-export const activities = {
-  why: "Every partnership brings a service closer to citizens.",
-  list: [
-    { partner: "Ministry of Lands, JICA, Aero Toyota", what: "National base map", bg: colors.white, rot: -1.5 },
-    { partner: "Sierra Leone Police", what: "ICT training programme", bg: colors.navy, rot: 1 },
-    { partner: "UNICEF", what: "Project Giga school connectivity", bg: colors.yellow, rot: -1 },
-    { partner: "MoPED", what: "Data for national planning", bg: colors.blue, rot: 1.5 },
-    { partner: "Ministry of Health (DPHC)", what: "Primary health care systems", bg: colors.orange, rot: -1 },
-    { partner: "CRS", what: "Spatial data workshop for government staff", bg: colors.white, rot: 1 },
-  ],
+  tickets: [
+    { stub: "Sep", name: "AI and Deepfake campaign launch", place: "Freetown" },
+    { stub: "ECOWAS", name: "Mid-Year Summit delegate accreditation" },
+    { stub: "Jul", name: "Timbuktoo UniPod hub launch", place: "FBC" },
+    { stub: "Jul", name: "National base map", place: "With JICA and Aero Toyota" },
+    { stub: "Nov", name: "Salone Business Connect", place: "Bo" },
+    { stub: "Nov", name: "DPGA Annual Members Meeting", place: "Paris" },
+    { stub: "Dec", name: "She Innovate grand finale", place: "FBC", extra: "150 girls applied, 50 finalists" },
+  ] as { stub: string; name: string; place?: string; extra?: string }[],
 };
 
 export const mous = [
@@ -226,14 +203,12 @@ export const scenes = [
   { id: "big-year", bg: colors.orange, light: true, duration: 4500 },
   { id: "projects", bg: colors.green, light: true, duration: 5000 },
   { id: "launched", bg: colors.blue, light: true, duration: 6500 },
-  { id: "events", bg: colors.navy, light: false, duration: 7000 },
-  { id: "activities", bg: colors.green, light: true, duration: 7000 },
+  { id: "out-and-about", bg: colors.navy, light: false, duration: 6000 },
   { id: "prestrack", bg: colors.navy, light: false, duration: 7000 },
   { id: "health", bg: colors.orange, light: true, duration: 7500 },
   { id: "trained", bg: colors.navy, light: false, duration: 7500 },
   { id: "verify", bg: colors.yellow, light: true, duration: 6000 },
   { id: "leh-wi-tok", bg: colors.orange, light: true, duration: 5500 },
-  { id: "she-innovate", bg: colors.green, light: true, duration: 6000 },
   { id: "gov-services", bg: colors.navy, light: false, duration: 7000 },
   { id: "in-house", bg: colors.yellow, light: true, duration: 7000 },
   { id: "mous", bg: colors.navy, light: false, duration: 7000 },
