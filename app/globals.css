@@ -139,6 +139,16 @@ body {
   }
 }
 
+.grow-right {
+  transform-origin: left;
+  animation: grow-right 0.8s cubic-bezier(0.2, 1.2, 0.4, 1) both;
+}
+@keyframes grow-right {
+  from {
+    transform: scaleX(0);
+  }
+}
+
 .marquee {
   display: inline-flex;
   white-space: nowrap;
