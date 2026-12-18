@@ -60,14 +60,27 @@ export const regulators: Regulator[] = [
   { code: "SLMDA", details: ["30 doctors trained in AI", "16 to 18 November 2026"] },
 ];
 
-export const training = {
-  thisYear: "1,200+",
-  dots: 120,
+export const hubs2026 = [
+  { name: "IPAM", certified: 4161, girls: 2480, boys: 1681 },
+  { name: "FBC", certified: 2162, girls: 1283, boys: 879 },
+  { name: "EBK, Makeni", certified: 1635, girls: 847, boys: 778 },
+  { name: "ETU, Kenema", certified: 616, girls: 346, boys: 270 },
+];
+
+const hubTotal = (key: "certified" | "girls" | "boys") => hubs2026.reduce((sum, h) => sum + h[key], 0);
+
+export const certified = {
+  total: hubTotal("certified"),
+  girls: hubTotal("girls"),
+  boys: hubTotal("boys"),
+  perDot: 100,
   allTime: "84,000+",
-  aiTraining: "Including 30 doctors, 30 Internal Affairs staff and 30 Africell staff trained in everyday AI.",
-  learningPassport: { value: "42,594", label: "Learning Passport users" },
-  hubs: "50+ Digital Learning Hubs countrywide.",
+  why: "More girls than boys gained digital skills this year.",
 };
+
+export const girlsShare = Math.round((certified.girls / certified.total) * 100);
+
+export const fmt = (n: number) => n.toLocaleString("en-US");
 
 export const deepfake = {
   launched: "Officially launched in Freetown, September 2026",
@@ -179,7 +192,7 @@ export const scenes = [
   { id: "launched", bg: colors.blue, light: true, duration: 6500 },
   { id: "prestrack", bg: colors.navy, light: false, duration: 7000 },
   { id: "health", bg: colors.orange, light: true, duration: 7500 },
-  // { id: "trained", bg: colors.navy, light: false, duration: 7000 },
+  { id: "trained", bg: colors.navy, light: false, duration: 7500 },
   { id: "verify", bg: colors.yellow, light: true, duration: 6000 },
   { id: "leh-wi-tok", bg: colors.orange, light: true, duration: 5500 },
   { id: "she-innovate", bg: colors.green, light: true, duration: 6000 },
