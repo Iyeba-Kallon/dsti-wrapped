@@ -99,7 +99,7 @@ export default function Summary({ onReplay }: { onReplay: () => void }) {
           <span className="display text-[44px] leading-none" style={{ color: colors.green }}>
             {fmt(certified.total)}
           </span>
-          <span className="text-[13px] font-bold leading-tight">people certified, {girlsShare}% girls</span>
+          <span className="text-[13px] font-bold leading-tight">people certified,<br />{girlsShare}% girls</span>
         </div>
 
         <div className="mt-3 grid grid-cols-2 gap-3">
