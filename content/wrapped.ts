@@ -129,7 +129,7 @@ export const outAndAbout = {
   why: "Showing up where Sierra Leone's digital future is decided.",
   tickets: [
     { stub: "Sep", name: "AI and Deepfake campaign launch", place: "Freetown" },
-    { stub: "ECOWAS", name: "Mid-Year Summit delegate accreditation" },
+    { stub: "ECOWAS", name: "Mid-Year Summit delegate accreditation", place: "Lungi" },
     { stub: "Jul", name: "Timbuktoo UniPod hub launch", place: "FBC" },
     { stub: "Jul", name: "National base map", place: "With JICA and Aero Toyota" },
     { stub: "Nov", name: "Salone Business Connect", place: "Bo" },
