@@ -135,6 +135,8 @@ export const outAndAbout = {
     { stub: "Nov", name: "Salone Business Connect", place: "Bo" },
     { stub: "Nov", name: "DPGA Annual Members Meeting", place: "Paris" },
     { stub: "Nov", name: "AI and Deepfake regional workshops" },
+    { stub: "Dec", name: "AHPC Digital Regulatory Platform launch", place: "Freetown" },
+    { stub: "Dec", name: "Leh Wi Tok launch", place: "Makeni" },
     { stub: "Dec", name: "She Innovate grand finale", place: "FBC", extra: "150 girls applied, 50 finalists" },
   ] as { stub: string; name: string; place?: string; extra?: string }[],
 };
