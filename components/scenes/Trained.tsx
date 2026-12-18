@@ -1,22 +1,24 @@
 import RollNumber from "../RollNumber";
-import { certified, colors, fmt, girlsShare, hubs2026 } from "@/content/wrapped";
+import { aiTrained, aiTrainees, certified, colors, fmt, girlsShare, hubs2026, trainedTotal } from "@/content/wrapped";
 
-const dots = Math.round(certified.total / certified.perDot);
+const dots = Math.round(trainedTotal / certified.perDot);
 const girlDots = Math.round(certified.girls / certified.perDot);
+const hubDots = Math.round(certified.total / certified.perDot);
+const dotColor = (k: number) => (k < girlDots ? colors.green : k < hubDots ? colors.blue : colors.orange);
 const topHub = Math.max(...hubs2026.map((h) => h.certified));
 
 export default function Trained() {
   return (
     <section className="scene" style={{ background: colors.navy, color: colors.white }}>
-      <p className="fade m-0 text-xl font-bold text-[#D4D6E8]">We certified</p>
+      <p className="fade m-0 text-xl font-bold text-[#D4D6E8]">We trained</p>
       <div className="flex flex-wrap items-end gap-x-3">
-        <RollNumber value={fmt(certified.total)} delay={0.3} className="text-[84px]" style={{ color: colors.green, letterSpacing: "-0.03em" }} />
+        <RollNumber value={fmt(trainedTotal)} delay={0.3} className="text-[84px]" style={{ color: colors.green, letterSpacing: "-0.03em" }} />
         <h2 className="display stretch m-0 pb-1.5 text-[36px]" style={{ animationDelay: ".5s" }}>
           people
         </h2>
       </div>
       <p className="fade m-0 mt-1 text-base font-semibold text-[#D4D6E8]" style={{ animationDelay: ".7s" }}>
-        across our {hubs2026.length} Digital Learning Hubs in 2026
+        {fmt(certified.total)} certified at our {hubs2026.length} Digital Learning Hubs, plus {aiTrained} trained in everyday AI
       </p>
 
       <div className="mt-3 flex items-center gap-3">
@@ -25,7 +27,7 @@ export default function Trained() {
             <div
               key={k}
               className="pop aspect-square rounded-full"
-              style={{ background: k < girlDots ? colors.green : colors.blue, animationDelay: `${0.9 + k * 0.012}s` }}
+              style={{ background: dotColor(k), animationDelay: `${0.9 + k * 0.012}s` }}
             />
           ))}
         </div>
@@ -40,6 +42,9 @@ export default function Trained() {
         <span className="opacity-60">·</span>
         <span className="h-2.5 w-2.5 rounded-full" style={{ background: colors.blue }} />
         Boys {fmt(certified.boys)}
+        <span className="opacity-60">·</span>
+        <span className="h-2.5 w-2.5 rounded-full" style={{ background: colors.orange }} />
+        AI {aiTrained}
         <span className="ml-auto text-[11px] font-semibold opacity-70">1 dot = {certified.perDot}</span>
       </p>
 
@@ -62,7 +67,7 @@ export default function Trained() {
         {certified.why}
       </p>
       <p className="fade m-0 mt-2 text-sm font-semibold text-[#D4D6E8]" style={{ animationDelay: "3.4s" }}>
-        {certified.aiTraining}
+        AI training: {aiTrainees.map((t) => `${t.count} ${t.group}`).join(", ")}.
       </p>
 
       <div className="mt-auto border-t-2 border-white/20 pt-3">

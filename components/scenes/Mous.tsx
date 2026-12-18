@@ -26,7 +26,7 @@ export default function Mous() {
               animationDelay: `${0.8 + k * 0.25}s`,
             }}
           >
-            <span className="display mt-1 block text-[17px] leading-none">{m.name}</span>
+            <span className="display block text-[17px] leading-none">{m.name}</span>
             {m.what && <p className="m-0 mt-1 text-[11.5px] font-semibold leading-snug">{m.what}</p>}
             <svg aria-hidden="true" className="mt-1" width="72" height="12" viewBox="0 0 120 26" fill="none">
               <path
